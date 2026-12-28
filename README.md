@@ -28,7 +28,7 @@ The repository is meant to complement the paper, especially in aspects that coul
 ├── architecture/
 │   ├── README.md
 │   ├── figure-01-result-transmission-architecture-highres.png
-│   └── figure-01-result-transmission-architecture.excalidraw
+│   └── figure-01-result-transmission-architecture-highres.excalidraw
 ├── methodology/
 │   ├── README.md
 │   ├── 01_search_strings/
