@@ -22,6 +22,7 @@ For readers interested in specific supporting materials, the main entry points a
 
 - [`../architecture/README.md`](../architecture/README.md) — explanation of the architectural figure, its scope, and the available editable/high-resolution artifacts;
 - [`../methodology/README.md`](../methodology/README.md) — detailed methodology protocol, including search dimensions, corpus construction, ranking workflow, and reproducibility notes;
+- [`../architecture/figure-1-reference-architecture-en.png`](../architecture/figure-1-reference-architecture-en.png) and [`../architecture/figure-2-reference-architecture-en.png`](../architecture/figure-2-reference-architecture-en.png) — Figures 1 and 2 of the article, in English, with the threat identifiers of the catalog;
 - [`../architecture/figure-01-result-transmission-architecture-highres.png`](../architecture/figure-01-result-transmission-architecture-highres.png) — preferred artifact for detailed visual inspection of components, flows, and trust boundaries;
 - [`../architecture/figure-01-result-transmission-architecture-highres.excalidraw`](../architecture/figure-01-result-transmission-architecture-highres.excalidraw) — editable architectural source file.
 
