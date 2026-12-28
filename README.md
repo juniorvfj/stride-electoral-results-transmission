@@ -27,6 +27,10 @@ The repository is meant to complement the paper, especially in aspects that coul
 ├── README.md
 ├── architecture/
 │   ├── README.md
+│   ├── figure-1-reference-architecture-en.png
+│   ├── figure-1-reference-architecture-en.excalidraw
+│   ├── figure-2-reference-architecture-en.png
+│   ├── figure-2-reference-architecture-en.excalidraw
 │   ├── figure-01-result-transmission-architecture-highres.png
 │   └── figure-01-result-transmission-architecture-highres.excalidraw
 ├── methodology/
@@ -48,14 +52,15 @@ The repository is meant to complement the paper, especially in aspects that coul
 
 ### `architecture/`
 
-This directory contains the artifacts related to **Figure 1** of the paper, which represents the reference architecture used in the STRIDE-based analysis of the results-transmission stage.
+This directory contains the artifacts related to **Figures 1 and 2** of the paper, which represent the reference architecture used in the STRIDE-based analysis of the results-transmission stage.
 
 It includes:
 
-* a **high-resolution image** for detailed inspection of components, flows, and trust boundaries;
-* an **editable Excalidraw source file** to improve legibility, transparency, and reuse.
+* **Figures 1 and 2 in English**, with the threat identifiers of the catalog, and the **complete figure** in Portuguese, with the numbered trust boundaries;
+* a **high-resolution image** of each figure for detailed inspection of components, flows, and trust boundaries;
+* an **editable Excalidraw source file** of each figure to improve legibility, transparency, and reuse.
 
-For a detailed explanation of the figure, its architectural scope, and the intended use of the files, see:
+For a detailed explanation of the figures, their architectural scope, and the intended use of the files, see:
 
 * [`architecture/README.md`](architecture/README.md)
 
